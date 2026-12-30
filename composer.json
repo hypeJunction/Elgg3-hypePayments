@@ -22,7 +22,7 @@
 		"moneyphp/money": "^4.0"
 	},
 	"extra": {
-		"installer-name": "hypePayments"
+		"installer-name": "hypepayments"
 	},
 	"config": {
 		"allow-plugins": {
